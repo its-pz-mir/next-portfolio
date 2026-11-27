@@ -34,7 +34,7 @@ const ProfileDetails = () => {
       <div className="details mt-6 bg-gray-50 dark:bg-gray-900 dark:text-white p-4 rounded-lg shadow-sm space-y-4">
         {/* Phone */}
         <a
-          href="tel:+923204818484"
+          href="tel:+923400794104"
           className="flex items-center space-x-4 border-b pb-3 hover:opacity-80 transition"
         >
           <div className="w-10 flex justify-center">
@@ -43,7 +43,7 @@ const ProfileDetails = () => {
           <div>
             <h2 className="text-xs dark:text-white uppercase text-gray-500">Phone</h2>
             <p className="text-sm dark:text-gray-300 text-gray-800">
-              +92 320 4818484
+              +92 340 0794104
             </p>
           </div>
         </a>

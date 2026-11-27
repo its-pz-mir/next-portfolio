@@ -14,23 +14,23 @@ const raleway = Raleway({
 
 // METASATA for SEO
 export const metadata = {
-  title: "Home | Usman Shoukat - Full Stack Developer",
-  description: "Portfolio of Usman Shoukat, a MERN stack web developer from Pakistan.",
+  title: "Home | Usman Shouket - Full Stack Developer",
+  description: "Portfolio of Usman Shouket, a MERN stack web developer from Pakistan.",
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: "Usman Shoukat | Full Stack Developer",
+    title: "Usman Shouket | Full Stack Developer",
     description: "Explore my web development projects and digital marketing expertise.",
     url: "https://www.usmanshouket.tech",
-    siteName: "Usman Shoukat Portfolio",
+    siteName: "Usman Shouket Portfolio",
     images: [
       {
         url: "/profile.jpg",
         width: 1200,
         height: 630,
-        alt: "Usman Shoukat Portfolio Preview",
+        alt: "Usman Shouket Portfolio Preview",
       },
     ],
     locale: "en_PK",

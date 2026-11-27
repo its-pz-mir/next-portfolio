@@ -8,7 +8,7 @@ const SocialButtons = () => {
         facebook: "https://www.facebook.com/share/177r2FTJdD/",
         github: "https://github.com/its-pz-mir", // change to your real GitHub
         linkedin: "https://www.linkedin.com/in/usman-shouket-6858422b2/", // change to your LinkedIn
-        phone: "tel:+923204818484", // your number with 'tel:' for call link
+        phone: "tel:+923400794104", // your number with 'tel:' for call link
     };
 
     const handleClick = (url) => {
