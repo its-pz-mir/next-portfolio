@@ -86,8 +86,8 @@ const ProfileDetails = () => {
       {/* CV Download Button */}
       <div className="flex justify-center mt-6">
         <a
-          href="/Usman-CV.pdf"
-          download="Usman-CV.pdf"
+          href="/Usman-Cv.pdf"
+          download="Usman-Cv.pdf"
           className="bg-[#EC1B09] px-8 hover:bg-[#ff453a] py-3 rounded-full text-white font-[500] cursor-pointer text-center"
         >
           Download CV
