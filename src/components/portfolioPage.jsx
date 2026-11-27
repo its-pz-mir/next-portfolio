@@ -6,11 +6,10 @@ const categories = ["All", "React", "Next", "Mern"];
 
 
 const portfolioData = [
-    { no: 1, title: "Project 1", category: "React", link: "https://cleancreation-five.vercel.app/", image: "/projects/first.JPG" },
-    { no: 2, title: "Project 2", category: "Next", link: "https://food-app-eight-green.vercel.app/", image: "/projects/second.JPG" },
-    { no: 3, title: "Project 3", category: "React", link: "https://redux-toolkit-cart-amber.vercel.app/", image: "/projects/third.JPG" },
-    { no: 4, title: "Project 4", category: "Next", link: "https://new-mu-three.vercel.app/", image: "/projects/fourth.PNG" },
-    { no: 5, title: "Project 5", category: "Mern", link: "/project5.png", image: "/projects/fifth.png" },
+    { no: 1, title: "Project 1", category: "Next", link: "https://alaahadassociates.com/", image: "/projects/third.png" },
+    { no: 2, title: "Project 2", category: "Next", link: "https://new-mu-three.vercel.app/", image: "/projects/fourth.PNG" },
+    { no: 3, title: "Project 3", category: "React", link: "https://cleancreation-five.vercel.app/", image: "/projects/first.JPG" },
+    { no: 4, title: "Project 4", category: "Next", link: "https://food-app-eight-green.vercel.app/", image: "/projects/second.JPG" },
 ];
 const PortfolioPage = () => {
 

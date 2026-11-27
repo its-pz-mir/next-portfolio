@@ -55,11 +55,10 @@ export default function Home() {
           <div className="bg-[#FFEBD1] text-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-transform duration-300 transform hover:scale-105">
             <div className="flex items-center mb-3">
               <span className="text-[#ED250A] text-2xl"><NotebookPen /></span>
-              <h3 className="font-semibold text-xl ml-2">Mentorship</h3>
+              <h3 className="font-semibold text-xl ml-2">SEO</h3>
             </div>
             <p className="text-sm md:text-base leading-relaxed">
-              Passionate about sharing knowledge, I mentor aspiring developers, helping them grow
-              and excel in the ever-evolving tech landscape.
+              With my new SEO skills, I can optimize websites with strong on-page SEO and keyword research, and grow their search visibility and traffic by tracking performance in Google Search Console and Google Analytics.
             </p>
           </div>
         </div>

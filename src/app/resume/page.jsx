@@ -118,6 +118,7 @@ const Page = () => {
                         "Next.js",
                         "Tailwind CSS",
                         "Bootstrap",
+                        "On-Page SEO",
                     ].map((skill, index) => (
                         <div
                             key={index}
